@@ -9,7 +9,7 @@
     "lint:prettier": "prettier '**/*.js' --check",
     "lint": "npm run lint:eslint && npm run lint:prettier",
     "test": "c8 --reporter=json --reporter=text mocha -R spec --recursive",
-    "postversion": "git push -u origin $(git rev-parse --abbrev-ref HEAD) --follow-tags && npm publish && echo '…released.'",
+    "postversion": "git push -u origin $(git rev-parse --abbrev-ref HEAD) --follow-tags && echo '…tagged, npm publish runs in GitHub Actions.'",
     "preversion": "echo 'Releasing…' && npm ci",
     "release:major": "npm version major -m 'build: release major version %s'",
     "release:minor": "npm version minor -m 'build: release minor version %s'",
@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/Adslot/express-pug-static.git"
+    "url": "git+https://github.com/Adslot/express-pug-static.git"
   },
   "keywords": [
     "connect",
